@@ -19,7 +19,7 @@
   commit();
   ready=true;
  }
- ['spring-birthday-v10.jpg','summer-queue-v8.jpg','autumn-break-v8.jpg','winter-shop-v5.jpg','outdoor-spring-v5.jpg','outdoor-winter-v5.jpg','haagen-dazs-logo.png'].forEach(name=>{const preload=new Image();preload.src='assets/'+name;preload.decode?.().catch(()=>{});});
+ ['spring-birthday-v10.jpg','summer-queue-v8.jpg','autumn-break-v8.jpg','winter-shop-v6.jpg','outdoor-spring-v5.jpg','outdoor-winter-v5.jpg','haagen-dazs-logo.png'].forEach(name=>{const preload=new Image();preload.src='assets/'+name;preload.decode?.().catch(()=>{});});
  choice.addEventListener('change',()=>show(choice.value,true));nav.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>show(definitions[active+Number(b.dataset.step)][0],true)));
  window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
  document.addEventListener('keydown',event=>{if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||event.target.closest('input,textarea,select,[contenteditable="true"]'))return;const delta=event.key==='ArrowRight'?1:event.key==='ArrowLeft'?-1:0;if(!delta)return;event.preventDefault();const next=Math.max(0,Math.min(definitions.length-1,active+delta));if(next!==active)show(definitions[next][0],true);});

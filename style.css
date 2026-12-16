@@ -129,7 +129,7 @@ body.presentation{height:100svh;overflow:hidden;display:flex;flex-direction:colu
 /* Individual seasonal studies; each frame carries one moment. */
 .campaign-frame[style="--pos:0% 0%"]{background-image:url('assets/spring-birthday-v10.jpg');background-size:cover;background-position:center}
 .campaign-frame[style="--pos:0% 100%"]{background-image:url('assets/autumn-break-v8.jpg');background-size:cover;background-position:center}
-.campaign-frame[style="--pos:100% 100%"]{background-image:url('assets/winter-shop-v5.jpg');background-size:cover;background-position:center}
+.campaign-frame[style="--pos:100% 100%"]{background-image:url('assets/winter-shop-v6.jpg');background-size:cover;background-position:center}
 .home .seasonal-index::before{background-image:url('assets/summer-queue-v8.jpg')}
 .campaign-frame.summer-study,.season-chapter figure .campaign-frame.summer-study{background-image:url('assets/summer-queue-v8.jpg');background-size:cover;background-position:center}
 .presentation-intro .campaign-frame{aspect-ratio:16/9}
@@ -464,3 +464,4 @@ footer .name{font-weight:400}
 .home .shamel-word{font-size:clamp(2.75rem,5.8vw,7rem);line-height:.92;letter-spacing:-.055em;text-align:left}
 /* Shamel Pitts card: the redesign's own home page */
 .shamel-image{background:#be4030 url('assets/shamel-home.jpg?v=2') center top/cover no-repeat}
+.home .home-footer{justify-content:flex-end}
