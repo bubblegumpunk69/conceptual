@@ -476,3 +476,6 @@ footer .name{font-weight:400}
 /* partnership: the closing sentence holds one line */
 .own-line{display:block}
 @media (min-width:900px){.own-line{white-space:nowrap}}
+
+/* casting direction sits apart from the description above it */
+.execution p+p{margin-top:10px !important}
