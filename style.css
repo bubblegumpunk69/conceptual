@@ -486,3 +486,6 @@ footer .name{font-weight:400}
 
 /* until the slides are arranged, show none of the long page they are made from */
 .arranging main,.arranging footer{visibility:hidden}
+
+/* the line that closes the deck, in the same gold as "Taste stays." */
+.closing-pitch .gold{color:#9a7838}
