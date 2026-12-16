@@ -465,3 +465,14 @@ footer .name{font-weight:400}
 /* Shamel Pitts card: the redesign's own home page */
 .shamel-image{background:#be4030 url('assets/shamel-home.jpg?v=2') center top/cover no-repeat}
 .home .home-footer{justify-content:flex-end}
+
+/* films: give the title, description and sound note room (the column rule had zeroed every margin) */
+.presentation .edit-section .shot .time{margin:0 0 16px}
+.presentation .edit-section .shot h3,.presentation .edit-section .season-short h3{margin:0 0 14px;line-height:1.2;letter-spacing:-.015em}
+.presentation .edit-section .shot p{margin:0 0 14px;line-height:1.55}
+.presentation .edit-section .shot p.small{margin:0;line-height:1.5}
+.presentation .edit-section .season-short ol{margin:0 0 16px}
+.presentation .edit-section .shot .note,.presentation .edit-section .season-short .note{margin-top:22px}
+/* partnership: the closing sentence holds one line */
+.own-line{display:block}
+@media (min-width:900px){.own-line{white-space:nowrap}}
