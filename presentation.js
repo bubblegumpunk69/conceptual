@@ -24,6 +24,7 @@
  window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
  document.addEventListener('keydown',event=>{if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||event.target.closest('input,textarea,select,[contenteditable="true"]'))return;const delta=event.key==='ArrowRight'?1:event.key==='ArrowLeft'?-1:0;if(!delta)return;event.preventDefault();const next=Math.max(0,Math.min(definitions.length-1,active+delta));if(next!==active)show(definitions[next][0],true);});
  document.body.classList.add('presentation');show(location.hash.slice(1));
+ document.documentElement.classList.remove('arranging');
 })();
 (() => {
  const sequence=document.querySelector('#campaign-sequence');if(!sequence)return;

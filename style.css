@@ -483,3 +483,6 @@ footer .name{font-weight:400}
 .presentation .faces .side-col .execution{padding-top:22px;margin-bottom:22px}
 .presentation .faces .side-col .execution h3{margin-bottom:12px}
 .presentation .faces .side-col .execution p{line-height:1.6}
+
+/* until the slides are arranged, show none of the long page they are made from */
+.arranging main,.arranging footer{visibility:hidden}
