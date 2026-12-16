@@ -477,5 +477,9 @@ footer .name{font-weight:400}
 .own-line{display:block}
 @media (min-width:900px){.own-line{white-space:nowrap}}
 
-/* casting direction sits apart from the description above it */
-.execution p+p{margin-top:10px !important}
+/* a direct link to a slide must not scroll the heading up against the rule */
+.presentation .presentation-panel{scroll-margin-top:48px}
+/* returning faces: three entries with room around each */
+.presentation .faces .side-col .execution{padding-top:22px;margin-bottom:22px}
+.presentation .faces .side-col .execution h3{margin-bottom:12px}
+.presentation .faces .side-col .execution p{line-height:1.6}
