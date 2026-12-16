@@ -464,6 +464,3 @@ footer .name{font-weight:400}
 .home .shamel-word{font-size:clamp(2.75rem,5.8vw,7rem);line-height:.92;letter-spacing:-.055em;text-align:left}
 /* Shamel Pitts card: the redesign's own home page */
 .shamel-image{background:#be4030 url('assets/shamel-home.jpg?v=2') center top/cover no-repeat}
-
-/* phone: room for msh.bio and Home beside the title, on one line */
-@media (max-width:520px){.mast{gap:12px}.mast nav{gap:16px}}
